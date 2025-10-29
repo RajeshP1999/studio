@@ -107,7 +107,7 @@ const enrichArticle = (article: Omit<Article, 'category'> & { categoryId: string
 }
 
 export const getArticles = async (options?: { categorySlug?: string, query?: string }): Promise<Article[]> => {
-  let articles = ARTICLESDB.map(enrichArticle);
+  let articles = ARTICLES_DB.map(enrichArticle);
 
   if (options?.categorySlug) {
     articles = articles.filter(a => a.category.slug === options.categorySlug);
