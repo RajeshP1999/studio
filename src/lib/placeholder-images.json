@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-dynamics-crm",
+      "description": "A modern office setting with people collaborating around a computer showing CRM dashboards.",
+      "imageUrl": "https://picsum.photos/seed/dynamics-crm/1200/600",
+      "imageHint": "business collaboration"
+    },
+    {
+      "id": "power-platform-apps",
+      "description": "A close-up of a tablet screen displaying various Power Apps.",
+      "imageUrl": "https://picsum.photos/seed/power-platform/600/400",
+      "imageHint": "tablet screen"
+    },
+    {
+      "id": "microsoft-azure-cloud",
+      "description": "An abstract representation of cloud computing with network lines and nodes.",
+      "imageUrl": "https://picsum.photos/seed/microsoft-azure/600/400",
+      "imageHint": "cloud computing"
+    },
+    {
+      "id": "dynamics-365-sales",
+      "description": "A sales professional shaking hands with a client in a bright, modern office.",
+      "imageUrl": "https://picsum.photos/seed/dynamics-sales/600/400",
+      "imageHint": "business handshake"
+    },
+    {
+      "id-customer-service",
+      "description": "A customer service representative with a headset smiling and helping a customer.",
+      "imageUrl": "https://picsum.photos/seed/customer-service/600/400",
+      "imageHint": "customer support"
+    },
+    {
+      "id": "developer-coding-session",
+      "description": "A developer working on a laptop with lines of code visible on the screen.",
+      "imageUrl": "https://picsum.photos/seed/coding-session/600/400",
+      "imageHint": "developer coding"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Avatar for a user named Alice Johnson.",
+      "imageUrl": "https://picsum.photos/seed/user1/40/40",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Avatar for a user named Bob Williams.",
+      "imageUrl": "https://picsum.photos/seed/user2/40/40",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "Avatar for a user named Charlie Brown.",
+      "imageUrl": "https://picsum.photos/seed/user3/40/40",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "author-raj-kumar",
+      "description": "Professional headshot of the author, Raj Kumar.",
+      "imageUrl": "https://picsum.photos/seed/authorraj/40/40",
+      "imageHint": "professional headshot"
+    }
+  ]
 }
